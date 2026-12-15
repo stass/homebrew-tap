@@ -6,6 +6,7 @@ class Blew < Formula
   sha256 "7c15c86f360a80b0030417746c5eeaedf975e8a2a8e250f1df8aa24ab764e953"
   license "BSD-2-Clause"
 
+  env :std
   depends_on :macos
   depends_on xcode: ["15.0", :build]
 
