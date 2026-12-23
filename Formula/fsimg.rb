@@ -5,8 +5,8 @@
 class Fsimg < Formula
   desc "Create, list, verify and extract filesystem images without mounting"
   homepage "https://github.com/stass/fsimg"
-  url "https://github.com/stass/fsimg/releases/download/v0.1.0/fsimg-0.1.0.tar.xz"
-  sha256 "4a07f508d0ba174e5219b6ab811a962c6f084d1edc1a62a1bd243c1e1e95f003"
+  url "https://github.com/stass/fsimg/releases/download/v0.2.0/fsimg-0.2.0.tar.xz"
+  sha256 "4554703fe55f6c32e80478e6f8d190d347049965dff97304b3e6f8bbf596b137"
   license "BSD-2-Clause"
 
   depends_on "pkgconf" => [:build, :test]
